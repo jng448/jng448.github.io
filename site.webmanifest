@@ -1,0 +1,9 @@
+{
+  "name": "John Nguyen | Senior SDET",
+  "short_name": "John Nguyen",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#1a1a1a",
+  "theme_color": "#000000",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
